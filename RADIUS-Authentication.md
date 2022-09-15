@@ -1,1 +1,1 @@
-,,,
+The Radius process starts with the client sending the server a RADIUS authentication request. The client decides what's in the request. After receiving the request the server begins to query the modules to see which module can fulfill the request. If the module does not recognize anything or does not need to look up anything, it will not do anything. Also, the server for Auth-Type depends on the "known good" password as to whether the server will reject it. 
